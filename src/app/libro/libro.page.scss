@@ -1,0 +1,60 @@
+.fondo {
+  --background: linear-gradient(to bottom, #ffd6c9, #f2709c);
+  text-align: center;
+}
+
+.titulo {
+  font-family: "Comic Sans MS";
+  color: #c24a66;
+  margin-top: 20px;
+  font-size: 2rem;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portada {
+  width: 200px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.nombre-libro {
+  font-family: "Comic Sans MS";
+  color: #a13d59;
+  font-size: 1.2rem;
+  margin-top: 8px;
+}
+
+.estrellas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.estrella {
+  color: gold;
+  font-size: 28px;
+  margin: 4px 0;
+}
+
+.btn-favoritos {
+  background-color: #a13d59;
+  color: white;
+  border-radius: 12px;
+  margin: 25px auto 10px;
+  width: 70%;
+  font-family: "Comic Sans MS";
+}
+
+.btn-volver {
+  background-color: #f7a4c4;
+  color: #5a1634;
+  border-radius: 12px;
+  width: 70%;
+  font-family: "Comic Sans MS";
+}

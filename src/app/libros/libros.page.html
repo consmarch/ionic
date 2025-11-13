@@ -1,0 +1,39 @@
+<ion-header translucent="true">
+  <ion-toolbar>
+    <ion-title class="titulo">Biblioteca</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="contenedor">
+    <div class="libro">
+      <img src="assets/libros/desastres.jpg" alt="Tú y otros desastres naturales" />
+      <p>Tú y otros desastres naturales</p>
+    </div>
+
+    <div class="libro">
+      <img src="assets/libros/adosmetrosdeti.jpg" alt="A dos metros de ti" />
+      <p>A dos metros de ti</p>
+    </div>
+
+    <div class="libro">
+      <img src="assets/libros/nosotrosemlaluna.jpg" alt="Nosotros en la luna" />
+      <p>Nosotros en la luna</p>
+    </div>
+
+    <div class="libro">
+      <img src="assets/libros/bajolamismaestrella.jpg" alt="Bajo la misma estrella" />
+      <p>Bajo la misma estrella</p>
+    </div>
+  </div>
+
+  <div class="botones-final">
+    <ion-button expand="block" color="light" routerLink="/home">
+Volver atras
+    </ion-button>
+
+    <ion-button expand="block" color="light" routerLink="/libro">
+      Ver libros
+    </ion-button>
+  </div>
+</ion-content>
